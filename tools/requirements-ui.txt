@@ -1,0 +1,3 @@
+# Dependencia da interface serial (tools/serial_ui.py).
+# tkinter e winsound ja vem no Python oficial do Windows.
+pyserial>=3.5

@@ -1,0 +1,19 @@
+Coloque aqui os audios de cada gesto, com o nome em minusculas:
+
+    oi.wav     -> gesto OI
+    sou.wav    -> gesto SOU
+    f.wav      -> gesto F
+    l.wav      -> gesto L
+    a.wav      -> gesto A
+    v.wav      -> gesto V
+    i.wav      -> gesto I
+
+Formato recomendado: WAV, PCM 16 bits, 44,1 kHz, mono, menos de 2 segundos.
+
+O programa tools/serial_ui.py toca o arquivo correspondente sempre que o
+firmware imprime GESTO=<token>. Se o arquivo nao existir, ele toca um bipe
+proprio daquele gesto (880 Hz para OI, 760 SOU, 640 F, 560 L, 480 A,
+400 V, 340 I), entao da para testar o fluxo inteiro antes de gravar as vozes.
+
+Nao precisa reiniciar o programa ao adicionar os arquivos: ele verifica a
+existencia do WAV a cada gesto reconhecido.
